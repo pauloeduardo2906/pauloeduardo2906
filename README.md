@@ -12,25 +12,40 @@
 
 ## Sobre mim
 
-Desenvolvedor full stack com foco no ecossistema **JavaScript/TypeScript**. Construo aplicações completas, do front-end ao back-end: interfaces em **React**, APIs em **Node.js** e integração com bancos de dados. Também tenho base em **PHP**, **MySQL** e **Kotlin/Android**, construída em projetos e estudos anteriores.
+Desenvolvedor full-stack com foco no ecossistema **JavaScript** — **React**, **Node.js** e **TypeScript**. Tenho experiência prática na **modernização de sistemas legados**, atuando desde o levantamento de requisitos via engenharia reversa até a implementação de interfaces responsivas com **Tailwind CSS**.
 
-Busco uma oportunidade como desenvolvedor full stack para aplicar essa experiência em produtos reais, evoluir tecnicamente e contribuir com times que valorizam código limpo e entrega consistente.
+Capacidade comprovada em resolver problemas de lógica de negócio complexos, como a criação de **calendários dinâmicos** e a **automação de relatórios**. Comprometido com a atualização constante em ferramentas modernas para a entrega de soluções escaláveis.
 
 ## O que eu faço
 
-- **Front-end:** interfaces responsivas e acessíveis com React, TypeScript, HTML5 e CSS3
-- **Back-end:** APIs REST com Node.js e TypeScript, autenticação e regras de negócio
-- **Banco de dados:** modelagem e consultas com MySQL, CRUD completo e relatórios
-- **Trabalho em equipe:** experiência em hackathon com desenvolvimento colaborativo via Git e GitHub
+- **Front-end:** interfaces responsivas com React.js, TypeScript, HTML5, CSS3, SASS, Bootstrap e Tailwind CSS
+- **Back-end:** APIs com Node.js e Express, autenticação JWT e regras de negócio complexas
+- **Banco de dados:** MySQL/MariaDB e PostgreSQL, com Sequelize e Prisma ORM
+- **Modernização de legados:** engenharia reversa de sistemas sem acesso ao código-fonte original, reconstruindo a aplicação do zero
+- **Ferramentas e design:** Git, Figma, Photoshop e WordPress
 
 ## Projetos em destaque
 
 | Projeto | Descrição | Tecnologias |
 | --- | --- | --- |
-| [malajc-front](https://github.com/pauloeduardo2906/malajc-front) + [malajc-back](https://github.com/pauloeduardo2906/malajc-back) | Sistema de gestão completo: cadastro de clientes e contatos, contas a pagar, usuários com login e privilégios, CRUD completo, relatórios e exportação de planilhas | JavaScript · TypeScript · Node.js |
+| [Sistema Web MalaJC](https://github.com/pauloeduardo2906/malajc-front) ([front](https://github.com/pauloeduardo2906/malajc-front) + [back](https://github.com/pauloeduardo2906/malajc-back)) | Sistema web responsivo construído do zero para substituir um software legado, via engenharia reversa a partir de capturas de tela, sem acesso ao código-fonte original. Módulos de clientes, contatos, contas a pagar, usuários e processos de PI (Programação de Inserção), calendário dinâmico de inserções, autenticação JWT, relatórios em PDF e exportação para planilhas (ExcelJS) | React · Tailwind CSS · Node.js · Express · Sequelize · MySQL · TypeScript |
 | [nlw-expert-notes](https://github.com/pauloeduardo2906/nlw-expert-notes) | App de notas com gravação por voz (Speech Recognition), busca e exclusão | React · TypeScript · Tailwind CSS · Radix UI |
 | [hackathon-orange-juice-squad39-frontend](https://github.com/pauloeduardo2906/hackathon-orange-juice-squad39-frontend) | Projeto do Hackathon FCamara / Orange Juice, desenvolvido em equipe (Squad 39) | Front-end · Trabalho em equipe |
 | [podcastr](https://github.com/pauloeduardo2906/podcastr) | Plataforma de transmissão de podcasts desenvolvida com a Rocketseat | TypeScript |
+
+## Experiência profissional
+
+- **Desenvolvedor Full-Stack (Freelancer)** — atualmente · Criação de aplicações web end-to-end para diversos clientes, com sistemas escaláveis e interfaces intuitivas
+- **Desenvolvedor Web** — Imobiliária Fernando & Fernandes LTDA · jun–jul/2016 · Gerenciamento do portal imobiliário e criação de anúncios
+- **Assistente de TI** — Mídia Mídia Comunicação · jan–mai/2016 · Desenvolvimento web (WordPress, PHP, Bootstrap, HTML5), design (Photoshop e Fireworks), help desk e suporte em redes
+- **Estagiário** — Justiça Federal, Seção Judiciária do Rio de Janeiro · mai/2013–fev/2015 · Administração de e-mails corporativos (Exchange Management Console) e backup/restore em servidores (Tivoli Storage Manager)
+- **Estagiário** — Superintendência Regional da Receita Federal do Brasil, 7ª RF · nov/2011–nov/2012 · Apoio a auditores fiscais com planilhas, cálculo de impostos e relatórios
+
+## Formação e idiomas
+
+- **Análise e Desenvolvimento de Sistemas** — UNICARIOCA · concluído em dez/2014
+- **Técnico em Processamento de Dados** — Colégio São Sebastião · 2007–2009
+- **Inglês:** intermediário
 
 ## Tecnologias e ferramentas
 
@@ -47,7 +62,11 @@ Busco uma oportunidade como desenvolvedor full stack para aplicar essa experiên
 
 <br/>
 
-**HTML5 · CSS3 · JavaScript · TypeScript · ReactJS · NodeJS · PHP · MySQL · Kotlin · Git · GitHub**
+- **Linguagens:** JavaScript (ES6+) · TypeScript
+- **Front-end:** HTML5 · CSS3 · SASS · Bootstrap · Tailwind CSS · React.js
+- **Back-end:** Node.js · Express · Sequelize · Prisma ORM
+- **Banco de dados:** MySQL/MariaDB · PostgreSQL
+- **Ferramentas e design:** Git · GitHub · Figma · Photoshop · WordPress
 
 ## Estatísticas do GitHub
 
