@@ -25,7 +25,6 @@ Tenho experiência prática na **modernização de sistemas legados**, engenhari
   <img align="center" alt="TypeScript" title="TypeScript" height="30" width="40" src="https://raw.githubusercontent.com/devicons/devicon/master/icons/typescript/typescript-plain.svg">
   <img align="center" alt="ReactJS" title="ReactJS" height="30" width="40" src="https://raw.githubusercontent.com/devicons/devicon/master/icons/react/react-original.svg">
   <img align="center" alt="NodeJS" title="NodeJS" height="30" width="40" src="https://raw.githubusercontent.com/devicons/devicon/master/icons/nodejs/nodejs-original.svg">
-  <img align="center" alt="PHP" title="PHP" height="45" src="https://raw.githubusercontent.com/devicons/devicon/master/icons/php/php-original.svg"/>
   <img align="center" alt="MySQL" title="MySQL" height="30" width="40" src="https://raw.githubusercontent.com/devicons/devicon/master/icons/mysql/mysql-original.svg">
 </div>
 
@@ -97,14 +96,16 @@ Plataforma de transmissão de podcasts desenvolvida durante os estudos com a Roc
 ## Contato
 
 <p>
-<sub><img height="30rem" src="https://logodownload.org/wp-content/uploads/2015/04/whatsapp-logo-png-0-1536x1536.png"></sub> <sup> - (21) 96750-2311</sup>
+<sub><img height="30rem" src="https://logodownload.org/wp-content/uploads/2015/04/whatsapp-logo-png-0-1536x1536.png"></sub> <sup>(21) 96750-2311</sup>
 </p>
 
 <p>
-<sub><img height="20rem" src="https://imagepng.org/wp-content/uploads/2018/03/gmail-cone-icon.png"></sub> <sup> - pauloeduardo2906@gmail.com</sup>
+<sub><img height="20rem" src="https://imagepng.org/wp-content/uploads/2018/03/gmail-cone-icon.png"></sub> <sup>pauloeduardo2906@gmail.com</sup>
 </p>
 
-- LinkedIn: [linkedin.com/in/pauloeduardojr](https://www.linkedin.com/in/pauloeduardojr/)
+<p>
+<sub><img height="25rem" src="https://raw.githubusercontent.com/devicons/devicon/master/icons/linkedin/linkedin-original.svg"></sub> <sup><a href="https://www.linkedin.com/in/pauloeduardojr/">linkedin.com/in/pauloeduardojr</a></sup>
+</p>
 
 ---
 
